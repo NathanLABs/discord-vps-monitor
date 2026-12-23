@@ -1,0 +1,8 @@
+# Rahasia dan data milik VPS. Pola .env* ikut menangkap salinan seperti .env.save atau .env.bak
+.env*
+!.env.example
+data/
+
+# Dibuat otomatis
+node_modules/
+*.log

@@ -1,0 +1,21 @@
+{
+  "name": "bot-vps",
+  "version": "1.0.0",
+  "description": "Bot Discord untuk memantau VPS Linux lewat DM",
+  "private": true,
+  "type": "module",
+  "main": "src/index.js",
+  "engines": {
+    "node": ">=22"
+  },
+  "scripts": {
+    "start": "node src/index.js",
+    "ukur": "node scripts/ukur.js",
+    "test": "node --disable-warning=ExperimentalWarning --test \"test/*.test.js\""
+  },
+  "dependencies": {
+    "@napi-rs/canvas": "^1.2.1",
+    "dejavu-fonts-ttf": "^2.37.3",
+    "discord.js": "^14.28.1"
+  }
+}
